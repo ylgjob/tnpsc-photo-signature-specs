@@ -1,0 +1,55 @@
+{
+  "exam": "TNPSC Group IV (2026)",
+  "source": {
+    "document": "TNPSC Group IV Notification 11/2026",
+    "clauses": [
+      "Annexure I §2.2 (OTR photo recency)",
+      "Annexure I §§3.3–3.4 (Photograph dimensions, name/date strip, 200 DPI paper scan, 20–50 KB)",
+      "Annexure I §3.5 (Signature box 6.0 x 2.0 cm, 230 x 75 px, 200 DPI scan, 10–20 KB)",
+      "Annexure I §3.6 (Rejection grounds for non-compliant uploads)"
+    ],
+    "officialPortal": "https://apply.tnpscexams.in/notification?app_id=UElZMDAwMDAwMQ",
+    "checkedDate": "2026-11-10"
+  },
+  "photograph": {
+    "format": ["image/jpeg"],
+    "filename": "Photograph.jpg",
+    "physicalCm": { "width": 3.5, "height": 4.5 },
+    "noticePixels": {
+      "width": 130,
+      "height": 170,
+      "faceAreaPx": 115,
+      "nameDateStripPx": 55
+    },
+    "scanDpi": 200,
+    "pixelsAt200Dpi": { "width": 276, "height": 354 },
+    "sizeKb": { "min": 20, "max": 50 },
+    "safeBytesIntersection": {
+      "minBytes": 20480,
+      "maxBytes": 49999,
+      "note": "Binary-safe floor (20 KiB) and decimal-safe ceiling (50 kB) so both 1000- and 1024-byte validators pass."
+    },
+    "background": "Plain white background; studio passport photo; no selfies or mobile snapshots",
+    "nameAndDateRequired": true
+  },
+  "signature": {
+    "format": ["image/jpeg"],
+    "filename": "Signature.jpg",
+    "physicalCm": { "width": 6.0, "height": 2.0 },
+    "noticePixels": { "width": 230, "height": 75 },
+    "commonSafePixels": {
+      "width": 400,
+      "height": 133,
+      "aspectRatio": "3:1",
+      "note": "Matches the 3:1 notice aspect ratio while staying inside reported portal upload ranges (300x100 to 450x200 px)."
+    },
+    "scanDpi": 200,
+    "sizeKb": { "min": 10, "max": 20 },
+    "safeBytesIntersection": {
+      "minBytes": 10240,
+      "maxBytes": 20000,
+      "note": "Binary-safe floor (10 KiB) and decimal-safe ceiling (20 kB)."
+    },
+    "ink": "Black or blue ink on plain white paper"
+  }
+}

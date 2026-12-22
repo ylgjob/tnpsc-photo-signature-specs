@@ -1,0 +1,20 @@
+{
+  "name": "tnpsc-photo-signature-specs",
+  "version": "1.0.0",
+  "description": "Structured TNPSC photo & signature upload specifications (Notification 11/2026) and zero-dependency JPEG byte/dimension/DPI validator.",
+  "type": "module",
+  "main": "src/validate.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "tnpsc",
+    "tnpsc-group-4",
+    "india-exams",
+    "jpeg-validator",
+    "image-compression",
+    "dpi"
+  ],
+  "license": "MIT",
+  "homepage": "https://tnpscsignaturecompressor.com/tnpsc-photo-signature-size/"
+}
