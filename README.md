@@ -4,6 +4,18 @@ Machine-readable specifications for Tamil Nadu Public Service Commission (TNPSC)
 
 > **Disclaimer:** Independent open-source reference and validator. Not affiliated with TNPSC. Always verify the latest rules in your current official exam notification before uploading.
 
+## Can I reuse my registration photo for Group IV?
+
+A JPEG can pass every file check and still be too old for the application. For example, a studio portrait taken one day before the notification could meet the registration age limit but fail the exam photo date rule.
+
+| Step | What to check in Notification 11/2026, Annexure I |
+| --- | --- |
+| One-Time Registration (§§2.2–2.3) | Use a photo taken within the last three months. Prepare Photograph.jpg (20–50 KB) and Signature.jpg (10–20 KB), both at 200 DPI. Registration alone does not submit an exam application. |
+| Group IV application (§3.3) | Use a colour studio photo taken on or after the notification date, with a white background and your name and the date of photography at the bottom. |
+| Correcting details (§§2.7.2, 3.2) | Review the prefilled details before submitting. An OTR edit only carries over to subsequent applications. |
+
+The validator checks file properties. Check the actual date and visible text yourself. The [TNPSC OTR photo and signature guide](https://tnpscsignaturecompressor.com/tnpsc-otr-photo-signature/) walks through both files. For the original wording, see [Annexure I, pages 23–25](https://d1cmkr5tdoeyjk.cloudfront.net/tnpsc/PIY0000001/notification/CCSE+_Group_IV_English_2026.pdf#page=23).
+
 ## Official Specifications Summary (Notification 11/2026)
 
 Source: TNPSC Group IV Notification 11/2026, Annexure I §§2.2 and 3.3–3.6 (checked 2026-11-10). Full machine-readable file: [`specs/tnpsc-group4-2026.json`](specs/tnpsc-group4-2026.json).
