@@ -1,9 +1,18 @@
 {
   "name": "tnpsc-photo-signature-specs",
   "version": "1.1.0",
-  "description": "Structured TNPSC photo & signature upload specifications (Notification 11/2026) and zero-dependency JPEG byte/dimension/DPI validator.",
+  "description": "Structured TNPSC photo & signature upload specifications (Notification 11/2026 Annexure I) and zero-dependency Node.js JPEG byte, dimension, and 200 DPI validator.",
   "type": "module",
   "main": "src/validate.mjs",
+  "bin": {
+    "tnpsc-validate": "src/validate.mjs"
+  },
+  "files": [
+    "src/",
+    "specs/",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
     "test": "node --test"
   },
@@ -16,5 +25,12 @@
     "dpi"
   ],
   "license": "MIT",
-  "homepage": "https://tnpscsignaturecompressor.com/tnpsc-photo-signature-size/"
+  "homepage": "https://tnpscsignaturecompressor.com/tnpsc-photo-signature-size/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ylgjob/tnpsc-photo-signature-specs.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ylgjob/tnpsc-photo-signature-specs/issues"
+  }
 }

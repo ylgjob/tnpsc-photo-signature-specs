@@ -6,7 +6,7 @@ Machine-readable specifications for Tamil Nadu Public Service Commission (TNPSC)
 
 ## Printable Spec Cheat Sheet (2026 Group IV · Annexure I)
 
-[![TNPSC Photo, Signature & OTR Spec Cheat Sheet (2026 Group IV, Notification 11/2026 Annexure I)](assets/tnpsc-2026-spec-cheat-sheet.png)](assets/tnpsc-2026-spec-cheat-sheet.pdf)
+[![TNPSC Photo, Signature & OTR Spec Cheat Sheet (2026 Group IV, Notification 11/2026 Annexure I)](https://raw.githubusercontent.com/ylgjob/tnpsc-photo-signature-specs/main/assets/tnpsc-2026-spec-cheat-sheet.png)](https://ylgjob.github.io/tnpsc-photo-signature-specs/tnpsc-2026-spec-cheat-sheet.pdf)
 
 - **High-resolution PNG (2100 × 2970, A4 ratio):** [`assets/tnpsc-2026-spec-cheat-sheet.png`](assets/tnpsc-2026-spec-cheat-sheet.png)
 - **Printable single-page A4 PDF:** [`assets/tnpsc-2026-spec-cheat-sheet.pdf`](assets/tnpsc-2026-spec-cheat-sheet.pdf)
