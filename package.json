@@ -1,6 +1,6 @@
 {
   "name": "tnpsc-photo-signature-specs",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Structured TNPSC photo & signature upload specifications (Notification 11/2026 Annexure I) and zero-dependency Node.js JPEG byte, dimension, and 200 DPI validator.",
   "type": "module",
   "main": "src/validate.mjs",
